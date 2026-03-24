@@ -1,0 +1,124 @@
+/* Background */
+body {
+  background-color: #ebebeb;
+}
+
+/* Primary Buttons */
+.btn-primary {
+  background-color: #152952 !important;
+  border-color: #152952 !important;
+}
+
+.btn-primary:hover {
+  background-color: #152952 !important;
+  border-color: #12213f !important;
+}
+
+/* Secondary Buttons */
+.btn-outline-primary {
+  color: #547792 !important;
+  border-color: #547792 !important;
+}
+
+.btn-outline-primary:hover {
+  background-color: #547792 !important;
+  color: white !important;
+}
+
+/* Accent Buttons */
+.btn-warning {
+  background-color: #FAB95B !important;
+  border-color: #FAB95B !important;
+  color: #152952 !important;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #152952 !important;
+}
+
+/* Sidebar */
+.sidebar {
+  /* background-color: #1A3263; */
+  background-color: #152952;
+  color: white;
+}
+
+.app-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  min-height: 100vh;
+  z-index: 1030;
+  flex-shrink: 0;
+}
+
+.app-sidebar-layout {
+  min-height: 100vh;
+}
+
+.app-sidebar-content {
+  margin-left: 260px;
+  width: calc(100% - 260px);
+  min-height: 100vh;
+}
+
+.app-navbar {
+  position: fixed;
+  top: 0;
+  left: 260px;
+  width: calc(100% - 260px);
+  z-index: 1020;
+  min-height: 64px;
+  box-sizing: border-box;
+}
+
+.app-main-section {
+  padding-top: 80px !important;
+}
+
+@media (max-width: 991.98px) {
+  .app-sidebar {
+    position: relative;
+    width: 100% !important;
+    height: auto;
+  }
+
+  .app-sidebar-layout {
+    flex-direction: column;
+  }
+
+  .app-sidebar-content {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .app-navbar {
+    position: relative;
+    left: 0;
+    width: 100%;
+  }
+
+  .app-main-section {
+    padding-top: 1.5rem !important;
+  }
+}
+
+/* Cards */
+.card {
+  border-radius: 10px;
+  border: none;
+}
+
+/* Columns */
+.column {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* Headings */
+h2, h3, h4, h5 {
+  color: #152952;
+}
